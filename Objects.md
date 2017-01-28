@@ -131,7 +131,7 @@ To remove any un-used field :
 }
 `````
 
-🔥  To prevent security leak, further improvement are needed and will be considered.
+🔥 To prevent security leak, further improvement are needed and will be considered during the next release.
 
 ## Deleting Objects
 
