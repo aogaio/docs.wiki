@@ -77,6 +77,25 @@ adding a new field is allowed as well :
 }
 `````
 
+If the object was found and modification was a successful : 
+
+`````
+{
+   "id":"AVmeyXFGavffWS8bRoob",
+   "updatedAt":"2017-01-17T08:31:09.214Z",
+}
+`````
+
+otherwise a `404` Not Found message will be returned:
+
+`````
+{
+   "message" : "Object AVmeyXFGavffWS8bRoobd was not found",
+   "code" : 404
+}
+`````
+
+
 Fields like `id`, `createdAt`, `updatedAt` are protected and by consequence ignored.
 
 Specific actions have been designed to simplify the modification.
@@ -135,9 +154,34 @@ To remove any un-used field :
 
 ## Deleting Objects
 
+To Delete an object form the data collection send a `DELETE` request to the classes URL.
+
+`DELETE /classes/<ObjectName>`
+
+If the object was deleted successfully, a `204` HTTP response will be returned.
+
 ## Batch Operations
 
 Batch operations is not supported yet.
 
 
-## Data Types
+## Field Types
+
+All basic data types are supported so far, including JSON objects, geolocations and date time. The following types are allowed for your fields.
+
+* String
+* Number
+* Boolean
+* JSON Objects
+** GeoPoint
+** Any Other Object
+* Arrays
+* DateTime
+* Null
+
+All types are auto-detected. For instance, if GeoPoint is defined correctly : (i.e. `{"lat" : 12.2, "lon": 23.4}`)
+it will be detected as being an GeoPoint.
+
+The `DateTime` type contains a field `iso` which contains a UTC timestamp stored in ISO 8601 format with millisecond precision: `YYYY-MM-DDTHH:MM:SS.MMMZ`.
+
+Note that the built-in `User`, `Role`, and `Schema` classes are prefixed by an dollar sign (`$`). Prefixing with an `$` is forbidden for developer-defined classes as it signifies the class is a special built-in.
