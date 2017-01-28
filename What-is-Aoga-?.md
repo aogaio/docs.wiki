@@ -1,7 +1,7 @@
 # What is Aoga?
 
 
-A RESTFul API that let you interact with a search engine easelly. Communication is done in HTTP requests. 
+A RESTFul API that let you interact with a search engine easelly. 
 Aoga uses ElasticSearch ```5.x``` as search engine as well as data collector.
 
 * Run a website using Aoga REST using JavaScript or any other language to communicate with the WebService
