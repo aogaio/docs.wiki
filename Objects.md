@@ -173,8 +173,8 @@ All basic data types are supported so far, including JSON objects, geolocations 
 * Number
 * Boolean
 * JSON Objects
-** GeoPoint
-** Any Other Object
+ ** GeoPoint
+ ** Any Other Object
 * Arrays
 * DateTime
 * Null
