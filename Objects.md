@@ -150,11 +150,11 @@ To remove any un-used field :
 }
 `````
 
-🔥 To prevent security leak, further improvement are needed and will be considered during the next release.
+🔥 To prevent security leak, further improvements are needed and will be considered during the next release.
 
 ## Deleting Objects
 
-To Delete an object form the data collection send a `DELETE` request to the classes URL.
+To Delete an object from the data collection send a `DELETE` request to the classes URL.
 
 `DELETE /classes/<ObjectName>`
 
@@ -180,8 +180,8 @@ All basic data types are supported so far, including JSON objects, geolocations 
 * Null
 
 All types are auto-detected. For instance, if GeoPoint is defined correctly : (i.e. `{"lat" : 12.2, "lon": 23.4}`)
-it will be detected as being an GeoPoint.
+it will be detected as being an `GeoPoint` type.
 
-The `DateTime` type contains a field `iso` which contains a UTC timestamp stored in ISO 8601 format with millisecond precision: `YYYY-MM-DDTHH:MM:SS.MMMZ`.
+The `DateTime` type is a UTC timestamp stored in ISO 8601 format with millisecond precision: `YYYY-MM-DDTHH:MM:SS.MMMZ`.
 
 Note that the built-in `User`, `Role`, and `Schema` classes are prefixed by an dollar sign (`$`). Prefixing with an `$` is forbidden for developer-defined classes as it signifies the class is a special built-in.
