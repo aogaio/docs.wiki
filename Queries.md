@@ -35,5 +35,6 @@ The format of the returned value is :
 ## Tips
 
 If you want to only count objects, use : 
+
 `GET /classes/<className>?count=true&size=0&query=...`
 
