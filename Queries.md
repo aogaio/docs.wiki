@@ -22,7 +22,7 @@ The format of the returned value is :
 # Query parameters
 
 | parameters        | Description           | Data Type  | Example |
-| ------------- |:-------------:| -----:| -----:|
+| ------------- |:-------------:| -----:|:-----|
 | query      | the query is based on native ElasticSearch DSL Query | String | https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax |
 | size      | the size of the document      |   int | size=10 |
 | from | starting from page     |    int |  from=2 |
